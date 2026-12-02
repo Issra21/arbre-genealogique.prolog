@@ -1,10 +1,10 @@
 # Thème clair imposé (même si le système est en mode sombre)
 [theme]
 base = "light"
-primaryColor = "#3B5BDB"
-backgroundColor = "#F5F7FB"
+primaryColor = "#E8590C"
+backgroundColor = "#FAF7F2"
 secondaryBackgroundColor = "#FFFFFF"
-textColor = "#1F2A44"
+textColor = "#14213D"
 font = "sans serif"
 
 [browser]
