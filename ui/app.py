@@ -184,7 +184,6 @@ ARBRE_SVG = (
 
 html_md(
     f'<div class="hero">{ARBRE_SVG}'
-    '<div class="surtitre">Programmation et IA · Master MRIR · FSG</div>'
     '<h1>Arbre généalogique intelligent</h1>'
     "<p>Une base de connaissances Prolog qui déduit les liens de parenté, détecte les incohérences "
     "et explique chacune de ses réponses.</p>"
