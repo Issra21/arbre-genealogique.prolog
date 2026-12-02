@@ -165,8 +165,27 @@ ids_declares = [p["id"] for p in declarees]
 alertes = g.get("alertes", [])
 stats = g["stats"]
 
+ARBRE_SVG = (
+    '<svg class="arbre" viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'
+    '<g fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2">'
+    '<path d="M150 34 V62 M70 62 H230 M70 62 V96 M150 62 V96 M230 62 V96 M40 96 H100 M40 96 V128 M100 96 V128"/>'
+    '<path d="M200 96 H260 M200 96 V128 M260 96 V128"/></g>'
+    '<path d="M150 62 H230 V96" fill="none" stroke="#F7A072" stroke-width="3" stroke-dasharray="6 5"/>'
+    '<g stroke-width="2.5">'
+    '<circle cx="150" cy="24" r="11" fill="#22335C" stroke="#fff"/>'
+    '<circle cx="70" cy="96" r="10" fill="#22335C" stroke="#9DB4F0"/>'
+    '<circle cx="150" cy="96" r="10" fill="#22335C" stroke="#F2A3C2"/>'
+    '<circle cx="230" cy="96" r="12" fill="#E8590C" stroke="#fff"/>'
+    '<circle cx="40" cy="138" r="9" fill="#22335C" stroke="#9DB4F0"/>'
+    '<circle cx="100" cy="138" r="9" fill="#22335C" stroke="#F2A3C2"/>'
+    '<circle cx="200" cy="138" r="9" fill="#22335C" stroke="#9DB4F0"/>'
+    '<circle cx="260" cy="138" r="9" fill="#22335C" stroke="#F2A3C2"/></g></svg>'
+)
+
 html_md(
-    '<div class="hero"><h1>Arbre généalogique intelligent</h1>'
+    f'<div class="hero">{ARBRE_SVG}'
+    '<div class="surtitre">Programmation et IA · Master MRIR · FSG</div>'
+    '<h1>Arbre généalogique intelligent</h1>'
     "<p>Une base de connaissances Prolog qui déduit les liens de parenté, détecte les incohérences "
     "et explique chacune de ses réponses.</p>"
     '<div class="tags"><span class="tag">Liens sur 3 niveaux</span><span class="tag">Détection d\'incohérences</span>'
