@@ -20,8 +20,8 @@ COULEURS = {
     "?": ("#ECEFF5", "#8A94AD"),      # inconnu
 }
 ROUGE = ("#FFE1E1", "#E03131")
-OR = ("#FFF3BF", "#F08C00")
-ORANGE_FORT = ("#FFD8A8", "#D9480F")
+OR = ("#FFE8D9", "#E8590C")
+ORANGE_FORT = ("#FFD3B8", "#B8430A")
 
 
 def _propre(texte) -> str:
@@ -189,8 +189,8 @@ OPTIONS = """
   "interaction": {"hover": true, "tooltipDelay": 120, "zoomView": false, "dragView": true,
                    "navigationButtons": false, "keyboard": false},
   "nodes": {"shape": "box", "margin": 10, "borderWidth": 2,
-            "shadow": {"enabled": true, "size": 8, "x": 0, "y": 3, "color": "rgba(40,60,120,0.18)"},
-            "font": {"face": "Segoe UI, Helvetica, Arial, sans-serif", "size": 15, "color": "#1F2A44"},
+            "shadow": {"enabled": true, "size": 8, "x": 0, "y": 3, "color": "rgba(20,33,61,0.16)"},
+            "font": {"face": "Inter, Segoe UI, Helvetica, Arial, sans-serif", "size": 15, "color": "#14213D"},
             "shapeProperties": {"borderRadius": 10}},
   "edges": {"smooth": false, "selectionWidth": 1}
 }
@@ -199,11 +199,11 @@ OPTIONS = """
 
 _SCRIPT_ZOOM = """<style>
 #zoombar { position:fixed; top:12px; right:12px; z-index:50; display:flex; flex-direction:column; gap:6px; }
-#zoombar button { width:36px; height:36px; border:1px solid #D5DDF5; border-radius:10px; background:#fff; color:#2B3F9E;
+#zoombar button { width:36px; height:36px; border:none; border-radius:999px; background:#14213D; color:#fff;
                   font:700 20px "Segoe UI",Arial,sans-serif; line-height:1; cursor:pointer; padding:0;
-                  box-shadow:0 2px 8px rgba(40,60,120,.14); }
-#zoombar button:hover { background:#E8EEFF; }
-#zoombar svg { width:16px; height:16px; stroke:#2B3F9E; fill:none; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
+                  box-shadow:0 4px 12px rgba(20,33,61,.25); }
+#zoombar button:hover { background:#E8590C; }
+#zoombar svg { width:16px; height:16px; stroke:#fff; fill:none; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
 </style>
 <div id="zoombar">
   <button id="zp" title="Zoom avant" aria-label="Zoom avant">+</button>
